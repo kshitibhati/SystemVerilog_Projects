@@ -1,0 +1,168 @@
+# //  Questa Sim
+# //  Version 10.0b win32 May  5 2011
+# //
+# //  Copyright 1991-2011 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# vsim -novopt ram_top 
+# Loading sv_std.std
+# Loading work.ram_pkg
+# Loading work.ram_top_sv_unit
+# Loading work.ram_top
+# Loading work.ram_if
+# Loading work.ram
+#  
+add wave -r /*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by:   Hostname:   ProcessID: 2
+#           Attempting to use alternate WLF file "./wlftg3jm9m".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftg3jm9m
+run -all
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Error: ../ENV//ram_gen.sv(20): Invalid call to class::randomize() via null class reference.
+#    Time: 0 ns  Iteration: 0  Region: /ram_pkg::ram_env::start
+# ** Error: Assertion error.
+#    Time: 0 ns  Scope: ram_pkg.ram_gen.start File: ../ENV//ram_gen.sv Line: 20
+# ** Fatal: (SIGSEGV) Bad handle or reference.
+#    Time: 5 ns  Iteration: 2  Process: /ram_pkg::ram_env::start/#FORK#51_feedddf File: ../ENV//ram_wd.sv
+# Fatal error in Task ram_pkg/ram_wd::send_to_dut at ../ENV//ram_wd.sv line 29
+# 
+# HDL call sequence:
+# Stopped at ../ENV//ram_wd.sv 29 Task ram_pkg/ram_wd::send_to_dut
+# called from  ../ENV//ram_wd.sv 21 Task ram_pkg/ram_wd::start
+# called from  ../ENV//ram_env.sv 51 Task ram_pkg/ram_env::start
+# 
+run -all
+# Cannot continue because of fatal error.
+# HDL call sequence:
+# Stopped at ../ENV//ram_wd.sv 29 Task ram_pkg/ram_wd::send_to_dut
+# called from  ../ENV//ram_wd.sv 21 Task ram_pkg/ram_wd::start
+# called from  ../ENV//ram_env.sv 51 Task ram_pkg/ram_env::start
+# 
+run -all
+# Cannot continue because of fatal error.
+# HDL call sequence:
+# Stopped at ../ENV//ram_wd.sv 29 Task ram_pkg/ram_wd::send_to_dut
+# called from  ../ENV//ram_wd.sv 21 Task ram_pkg/ram_wd::start
+# called from  ../ENV//ram_env.sv 51 Task ram_pkg/ram_env::start
+# 

@@ -1,0 +1,134 @@
+m255
+K3
+13
+cModel Technology
+Z0 dH:\SV\FIFO\SIM
+T_opt
+Z1 Vk3MzGXYiU1JcfS^iMbaeM0
+Z2 04 8 4 work fifo_top fast 0
+Z3 =1-74867a20a901-5e33f447-c0-2794
+Z4 o-quiet -auto_acc_if_foreign -work work
+Z5 n@_opt
+Z6 OE;O;10.0b;49
+Z7 dH:\SV\FIFO\SIM
+vfifo
+Z8 Ihzdl1_@U]h>>nIMK0Uol43
+Z9 VK1YgglZCEIHjWVDL^AQl_2
+Z10 dH:\SV\PROJECTS\FIFO\SIM
+Z11 w1573800976
+Z12 8../RTL/fifo_sv.v
+Z13 F../RTL/fifo_sv.v
+L0 7
+Z14 OE;L;10.0b;49
+r1
+31
+Z15 !s108 1580462722.656000
+Z16 !s107 ../TEST//fifo_test.sv|../ENV//fifo_env.sv|../ENV//fifo_sb.sv|../ENV//fifo_rf.sv|../ENV//fifo_rm.sv|../ENV//fifo_wm.sv|../ENV//fifo_rd.sv|../ENV//fifo_wd.sv|../ENV//fifo_gen.sv|../ENV//fifo_trans.sv|../TOP/fifo_top.sv|../TEST/fifo_pkg.sv|../ENV/interface.sv|../RTL/fifo_sv.v|
+Z17 !s90 -coveropt|3|+cover|+acc|../RTL/fifo_sv.v|../ENV/interface.sv|../TEST/fifo_pkg.sv|../TOP/fifo_top.sv|+incdir+../ENV/|+incdir+../TEST/|
+Z18 !s102 -coveropt 3 +cover
+Z19 o-coveropt 3 +cover +acc -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF -nocovercells
+Z20 !s92 -coveropt 3 +cover +acc +incdir+../ENV/ +incdir+../TEST/ -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF -nocovercells
+Z21 !s100 kJF]PjIkH9OgnUYQGHm@T2
+!s85 0
+Yfifo_if
+Z22 DXx6 sv_std 3 std 0 22 :CP]PHbGOHGT_H:3KF`8L2
+Z23 IT:@bi`6fc[nAB[QZ;R4Q=0
+Z24 Vh^@;PRnjDcBeWfnz>UV211
+S1
+R10
+Z25 w1574395092
+Z26 8../ENV/interface.sv
+Z27 F../ENV/interface.sv
+L0 1
+R14
+r1
+31
+R15
+R16
+R17
+R18
+R19
+R20
+Z28 !s100 YDkG5iFkISMCj<7K;8hfc2
+Z29 !s105 interface_sv_unit
+!s85 0
+Xfifo_pkg
+R22
+Z30 Idkm6FndP2:0BBD<d;ZE122
+Z31 Vdkm6FndP2:0BBD<d;ZE122
+S1
+R10
+Z32 w1580463163
+Z33 8../TEST/fifo_pkg.sv
+Z34 F../TEST/fifo_pkg.sv
+Z35 F../ENV//fifo_trans.sv
+Z36 F../ENV//fifo_gen.sv
+Z37 F../ENV//fifo_wd.sv
+Z38 F../ENV//fifo_rd.sv
+Z39 F../ENV//fifo_wm.sv
+Z40 F../ENV//fifo_rm.sv
+Z41 F../ENV//fifo_rf.sv
+Z42 F../ENV//fifo_sb.sv
+Z43 F../ENV//fifo_env.sv
+Z44 F../TEST//even_test.sv
+Z45 F../TEST//odd_test.sv
+L0 2
+R14
+r1
+31
+Z46 !s108 1580463167.864000
+Z47 !s107 ../TEST//fifo_test.sv|../TEST//odd_test.sv|../TEST//even_test.sv|../ENV//fifo_env.sv|../ENV//fifo_sb.sv|../ENV//fifo_rf.sv|../ENV//fifo_rm.sv|../ENV//fifo_wm.sv|../ENV//fifo_rd.sv|../ENV//fifo_wd.sv|../ENV//fifo_gen.sv|../ENV//fifo_trans.sv|../TOP/fifo_top.sv|../TEST/fifo_pkg.sv|../ENV/interface.sv|../RTL/fifo_sv.v|
+R17
+R18
+R19
+R20
+Z48 !s100 [0LV7Oci5bFIB4;B`ORL=0
+!s85 0
+vfifo_top
+R22
+Z49 DXx4 work 8 fifo_pkg 0 22 dkm6FndP2:0BBD<d;ZE122
+Z50 DXx4 work 16 fifo_top_sv_unit 0 22 MeGF=86^mI]XD]jHlmbPU0
+Z51 Vjm[e==4I2;RmTHHV>4^^02
+r1
+31
+Z52 !s100 NMV29bLG=4a3_EjThb5hK3
+Z53 IGnQD=n8E[EnnOaV`H<fdB3
+Z54 !s105 fifo_top_sv_unit
+S1
+R10
+Z55 w1573794499
+Z56 8../TOP/fifo_top.sv
+Z57 F../TOP/fifo_top.sv
+L0 3
+R14
+R46
+R47
+R17
+R18
+R19
+R20
+!s85 0
+Xfifo_top_sv_unit
+R22
+R49
+Z58 VMeGF=86^mI]XD]jHlmbPU0
+r1
+31
+Z59 IMeGF=86^mI]XD]jHlmbPU0
+S1
+R10
+Z60 w1580463005
+R56
+R57
+Z61 F../TEST//fifo_test.sv
+L1 1
+R14
+R46
+R47
+R17
+R18
+R19
+R20
+!s85 0
+Z62 !s100 gTb6817IkBK@ZX86=J5=g2
+!i103 1

@@ -1,0 +1,69 @@
+# //  Questa Sim
+# //  Version 10.0b win32 May  5 2011
+# //
+# //  Copyright 1991-2011 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# vsim -novopt ram_top 
+# Refreshing H:\SV\PROJECTS\ram\RAM Verification in sv\SIM\work.ram_top
+# Refreshing H:\SV\PROJECTS\ram\RAM Verification in sv\SIM\work.ram_top_sv_unit
+# Refreshing H:\SV\PROJECTS\ram\RAM Verification in sv\SIM\work.ram_pkg
+# Loading sv_std.std
+# Loading work.ram_pkg
+# Loading work.ram_top_sv_unit
+# Loading work.ram_top
+# Refreshing H:\SV\PROJECTS\ram\RAM Verification in sv\SIM\work.ram_if
+# Loading work.ram_if
+# Refreshing H:\SV\PROJECTS\ram\RAM Verification in sv\SIM\work.ram
+# Loading work.ram
+#  
+add wave -r /*
+run -all
+#  SUCCESS ! RD_data = 145 : 145 = temp_data
+#  SUCCESS ! RD_data = 176 : 176 = temp_data
+#  SUCCESS ! RD_data = 165 : 165 = temp_data
+#  SUCCESS ! RD_data =  72 :  72 = temp_data
+#  SUCCESS ! RD_data = 165 : 165 = temp_data
+#  SUCCESS ! RD_data = 248 : 248 = temp_data
+#  SUCCESS ! RD_data =  72 :  72 = temp_data
+#  SUCCESS ! RD_data = 145 : 145 = temp_data
+#  SUCCESS ! RD_data = 205 : 205 = temp_data
+#  SUCCESS ! RD_data =  34 :  34 = temp_data
+#  SUCCESS ! RD_data = 199 : 199 = temp_data
+#  SUCCESS ! RD_data =  72 :  72 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data = 237 : 237 = temp_data
+#  SUCCESS ! RD_data = 180 : 180 = temp_data
+#  SUCCESS ! RD_data = 228 : 228 = temp_data
+#  SUCCESS ! RD_data = 148 : 148 = temp_data
+#  SUCCESS ! RD_data = 145 : 145 = temp_data
+#  SUCCESS ! RD_data = 204 : 204 = temp_data
+#  SUCCESS ! RD_data =  75 :  75 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+#  SUCCESS ! RD_data =   1 :   1 = temp_data
+# ** Note: $finish    : ../TOP/ram_top.sv(30)
+#    Time: 500 ns  Iteration: 0  Instance: /ram_top
+# 1
+# Break in Module ram_top at ../TOP/ram_top.sv line 30

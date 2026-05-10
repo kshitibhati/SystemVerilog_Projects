@@ -1,0 +1,4 @@
+QuestaSim qverilog 10.0b Compiler 2011.05 May  5 2011
+qverilog ram_wd.sv 
+** Error: ram_wd.sv(4): Invalid type 'ram_trans'. Please check the type of the variable 'trans_h'.
+** Error: ram_wd.sv(7): Undefined variable: ram_trans.

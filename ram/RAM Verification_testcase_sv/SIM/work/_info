@@ -1,0 +1,143 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\sv\randmisation_sv\SIM
+vram
+V@ML:S;@nBPIlo?^0]XzRk0
+r1
+!s85 0
+31
+ILOUAX3cbOfBQ:LM<REK@93
+Z1 dD:\sv\randmisation_sv\SIM
+w1572934219
+8../RTL/ram.v
+F../RTL/ram.v
+L0 7
+Z2 OE;L;10.0b;49
+Z3 !s108 1573111122.832000
+Z4 !s107 ../TEST/ram_big_test.sv|../TEST/ram_small_test.sv|../ENV//ram_env.sv|../ENV//ram_sb.sv|../ENV//ram_rf.sv|../ENV//ram_rm.sv|../ENV//ram_wm.sv|../ENV//ram_rd.sv|../ENV//ram_wd.sv|../ENV//ram_gen.sv|../ENV//ram_trans.sv|../TOP/ram_top.sv|../TEST/ram_test.sv|../TEST/ram_pkg.sv|../ENV/interface.sv|../RTL/ram.v|
+Z5 !s90 ../RTL/ram.v|../ENV/interface.sv|../TEST/ram_pkg.sv|../TEST/ram_test.sv|../TOP/ram_top.sv|+incdir+../ENV/|+incdir+../TEST|
+Z6 o-L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+Z7 !s92 +incdir+../ENV/ +incdir+../TEST -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!s100 IJMW;BW>nBzeE1`9LMDDM3
+Yram_if
+Z8 DXx6 sv_std 3 std 0 22 :CP]PHbGOHGT_H:3KF`8L2
+V:lDK`YdM5ZSfB?iMGVN6z3
+r1
+31
+IN[6=njBg[>J71Bn_9O>4[1
+S1
+R1
+w1573013910
+8../ENV/interface.sv
+F../ENV/interface.sv
+L0 1
+R2
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!s100 dXTQBPE4JDf]Kf1zJeK4g2
+!s105 interface_sv_unit
+Xram_pkg
+R8
+VcOdJ<_jD5PQT_;`=?bTl;0
+r1
+31
+IcOdJ<_jD5PQT_;`=?bTl;0
+S1
+R1
+w1573103411
+8../TEST/ram_pkg.sv
+F../TEST/ram_pkg.sv
+F../ENV//ram_trans.sv
+F../ENV//ram_gen.sv
+F../ENV//ram_wd.sv
+F../ENV//ram_rd.sv
+F../ENV//ram_wm.sv
+F../ENV//ram_rm.sv
+F../ENV//ram_rf.sv
+F../ENV//ram_sb.sv
+F../ENV//ram_env.sv
+F../TEST/ram_small_test.sv
+F../TEST/ram_big_test.sv
+L0 2
+R2
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!s100 ?dXY6S9gTf`QT_zfJQkmW1
+Xram_test_sv_unit
+R8
+Z9 DXx4 work 7 ram_pkg 0 22 cOdJ<_jD5PQT_;`=?bTl;0
+IOo=FcjcTKTTNO:]5JA06c2
+VOo=FcjcTKTTNO:]5JA06c2
+S1
+R1
+Z10 w1573023390
+8../TEST/ram_test.sv
+Z11 F../TEST/ram_test.sv
+L0 1
+R2
+r1
+31
+R3
+R4
+R5
+R6
+R7
+!s100 VNODkFPBXdFVJmmNmzL8H0
+!i103 1
+!s85 0
+vram_top
+R8
+R9
+DXx4 work 15 ram_top_sv_unit 0 22 1`ITd;9M9lAlQWJZQnCfm1
+VjD4N<WdKZCRWReb^eU:<[3
+r1
+31
+I<:4WA=Ema9_j3Ib`i=l8>3
+S1
+R1
+w1572944014
+Z12 8../TOP/ram_top.sv
+Z13 F../TOP/ram_top.sv
+L0 3
+R2
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!s100 HP_`ATO`MF[c2o;iD8;YA2
+!s105 ram_top_sv_unit
+Xram_top_sv_unit
+R8
+R9
+V1`ITd;9M9lAlQWJZQnCfm1
+r1
+31
+I1`ITd;9M9lAlQWJZQnCfm1
+S1
+R1
+R10
+R12
+R13
+R11
+L1 1
+R2
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!s100 VR9=V@k5[o40SQz5Nzf4`1
+!i103 1

@@ -1,0 +1,170 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\PRAGNYA\Desktop\RAM_Verification_in_SV\RAM_Verification_in_SV\SIM
+T_opt
+V4I>2aUoYM]kz2KoX9HfS_0
+04 7 4 work ram_top fast 0
+=1-74867a20a901-5dcb8794-165-1b0c
+o-quiet -auto_acc_if_foreign -work work
+n@_opt
+OE;O;10.0b;49
+Z1 dC:\Users\PRAGNYA\Desktop\RAM_Verification_in_SV\RAM_Verification_in_SV\SIM
+vram
+V@ML:S;@nBPIlo?^0]XzRk0
+r1
+!s85 0
+31
+IUz9V@LEf1fd`S8F`jA^ZU2
+Z2 dH:\SV\PROJECTS\ram\RAM Verification in sv\SIM
+w1572934219
+8../RTL/ram.v
+F../RTL/ram.v
+L0 7
+Z3 OE;L;10.0b;49
+Z4 !s108 1578638891.747000
+Z5 !s107 ../TEST//ram_test.sv|../ENV//ram_env.sv|../ENV//ram_sb.sv|../ENV//ram_rf.sv|../ENV//ram_rm.sv|../ENV//ram_wm.sv|../ENV//ram_rd.sv|../ENV//ram_wd.sv|../ENV//ram_gen.sv|../ENV//ram_trans.sv|../TOP/ram_top.sv|../TEST/ram_pkg.sv|../ENV/interface.sv|../RTL/ram.v|
+Z6 !s90 ../RTL/ram.v|../ENV/interface.sv|../TEST/ram_pkg.sv|../TOP/ram_top.sv|+incdir+../ENV/|+incdir+../TEST/|
+Z7 o-L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+Z8 !s92 +incdir+../ENV/ +incdir+../TEST/ -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!s100 IJMW;BW>nBzeE1`9LMDDM3
+Yram_if
+Z9 DXx6 sv_std 3 std 0 22 :CP]PHbGOHGT_H:3KF`8L2
+V:lDK`YdM5ZSfB?iMGVN6z3
+r1
+31
+IWJ1=eY1O@YLhb>8JWT7>72
+S1
+R2
+w1573116957
+8../ENV/interface.sv
+F../ENV/interface.sv
+L0 1
+R3
+R4
+R5
+R6
+R7
+R8
+!s85 0
+!s100 c@Ye9hUcYJGO5W_AfjBeU2
+!s105 interface_sv_unit
+Xram_pkg
+R9
+Vf7CWi:K>?;<QmJbmWakG?3
+r1
+31
+If7CWi:K>?;<QmJbmWakG?3
+S1
+R2
+w1576224532
+8../TEST/ram_pkg.sv
+F../TEST/ram_pkg.sv
+F../ENV//ram_trans.sv
+F../ENV//ram_gen.sv
+F../ENV//ram_wd.sv
+F../ENV//ram_rd.sv
+F../ENV//ram_wm.sv
+F../ENV//ram_rm.sv
+F../ENV//ram_rf.sv
+F../ENV//ram_sb.sv
+F../ENV//ram_env.sv
+L0 2
+R3
+R4
+R5
+R6
+R7
+R8
+!s85 0
+!s100 LeL6Z;?LhiGQYmYHDilmU0
+Xram_test_sv_unit
+R9
+DXx4 work 7 ram_pkg 0 22 KEoE`eTiA@[=:hR;Y=SCX3
+IiZX_VCY=0:mcKRajn=O7L1
+ViZX_VCY=0:mcKRajn=O7L1
+S1
+dH:\SV\ram\RAM Verification in sv\SIM
+w1573104192
+8../TEST/ram_test.sv
+F../TEST/ram_test.sv
+L0 1
+R3
+r1
+31
+o-coveropt 3 +cover +acc -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF -nocovercells
+!s108 1573619595.603000
+!s107 ../ENV//ram_env.sv|../ENV//ram_sb.sv|../ENV//ram_rf.sv|../ENV//ram_rm.sv|../ENV//ram_wm.sv|../ENV//ram_rd.sv|../ENV//ram_wd.sv|../ENV//ram_gen.sv|../ENV//ram_trans.sv|../TOP/ram_top.sv|../TEST/ram_test.sv|../TEST/ram_pkg.sv|../ENV/interface.sv|../RTL/ram.v|
+!s90 -coveropt|3|+cover|+acc|../RTL/ram.v|../ENV/interface.sv|../TEST/ram_pkg.sv|../TEST/ram_test.sv|../TOP/ram_top.sv|+incdir+../ENV/|+incdir+../TEST|
+!s102 -coveropt 3 +cover
+!s92 -coveropt 3 +cover +acc +incdir+../ENV/ +incdir+../TEST -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF -nocovercells
+!s100 h]I^1mHRL3P@PDl8`V6^X3
+!i103 1
+!s85 0
+vram_top
+R9
+Z10 DXx4 work 7 ram_pkg 0 22 f7CWi:K>?;<QmJbmWakG?3
+DXx4 work 15 ram_top_sv_unit 0 22 ACSTRGSk69A?39:Ue]XTN1
+VjD4N<WdKZCRWReb^eU:<[3
+r1
+31
+IhSKOdFYmahCoc@^=9P9H?2
+S1
+R2
+Z11 w1573136845
+Z12 8../TOP/ram_top.sv
+Z13 F../TOP/ram_top.sv
+L0 3
+R3
+R4
+R5
+R6
+R7
+R8
+!s85 0
+!s100 HP_`ATO`MF[c2o;iD8;YA2
+!s105 ram_top_sv_unit
+Xram_top_sv_unit
+R9
+R10
+VACSTRGSk69A?39:Ue]XTN1
+r1
+31
+IACSTRGSk69A?39:Ue]XTN1
+S1
+R2
+R11
+R12
+R13
+F../TEST//ram_test.sv
+L1 1
+R3
+R4
+R5
+R6
+R7
+R8
+!s85 0
+!s100 8;aBT0hm<V9aZE91nkf893
+!i103 1
+Xram_trans_sv_unit
+R9
+I^nIT=1Uc0Z85jFVDPKUZc3
+V^nIT=1Uc0Z85jFVDPKUZc3
+S1
+R1
+w1485321625
+8../ENV/ram_trans.sv
+F../ENV/ram_trans.sv
+L0 1
+R3
+r1
+31
+R7
+!s100 a?QSi3JC:JzIhFU1zMY1B3
+!s108 1572934170.661000
+!s107 ../TEST/ram_test.sv|../TEST/ram_pkg.sv|../ENV/ram_wd.sv|../ENV/ram_rd.sv|../ENV/interface.sv|../ENV/ram_gen.sv|../ENV/ram_trans.sv|../RTL/ram.sv|
+!s90 ../RTL/ram.sv|../ENV/ram_trans.sv|../ENV/ram_gen.sv|../ENV/interface.sv|../ENV/ram_rd.sv|../ENV/ram_wd.sv|../TEST/ram_pkg.sv|../TEST/ram_test.sv|
+!i103 1
+!s85 0

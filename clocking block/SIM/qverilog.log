@@ -1,0 +1,3 @@
+QuestaSim qverilog 10.0b Compiler 2011.05 May  5 2011
+qverilog makefile.mak 
+** Error: makefile.mak(1): near "#": syntax error, unexpected '#', expecting class

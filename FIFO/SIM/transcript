@@ -1,0 +1,133 @@
+# vsim -coverage -do {coverage save -onexit -directive -cvg -codeall fifo_fun_cov; run -all;exit} -c -vopt fifo_top 
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by:   Hostname:   ProcessID: 4
+#           Attempting to use alternate WLF file "./wlfti6e1v5".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlfti6e1v5
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Sim
+# //  Version 10.0b win32 May  5 2011
+# //
+# //  Copyright 1991-2011 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading work.fifo_pkg
+# Loading work.fifo_top_sv_unit
+# Loading work.fifo_top(fast)
+# Loading work.fifo_if(fast)
+# Loading work.fifo(fast)
+# coverage save -onexit -directive -cvg -codeall fifo_fun_cov 
+#  run -all 
+# wr_addr= 8
+# wr_data= 98
+# wr_addr=15
+# wr_data=227
+# wr_addr= 2
+# wr_data= 17
+# wr_addr= 1
+# wr_data=160
+# wr_addr= 4
+# wr_data= 41
+#  SUCCESS ! RD_data =  17 :  17 = temp_data
+# wr_addr=11
+# wr_data= 18
+#  SUCCESS ! RD_data = 160 : 160 = temp_data
+# wr_addr=14
+# wr_data= 59
+#  SUCCESS ! RD_data =  41 :  41 = temp_data
+# wr_addr=13
+# wr_data=241
+#  SUCCESS ! RD_data =  18 :  18 = temp_data
+# wr_addr= 0
+# wr_data= 31
+#  SUCCESS ! RD_data =  59 :  59 = temp_data
+# wr_addr= 7
+# wr_data=233
+#  SUCCESS ! RD_data = 241 : 241 = temp_data
+# wr_addr=10
+# wr_data=230
+#  SUCCESS ! RD_data =  31 :  31 = temp_data
+# wr_addr= 9
+# wr_data=125
+#  SUCCESS ! RD_data = 233 : 233 = temp_data
+# wr_addr=12
+# wr_data= 62
+#  SUCCESS ! RD_data = 230 : 230 = temp_data
+# wr_addr= 3
+# wr_data= 71
+#  SUCCESS ! RD_data = 125 : 125 = temp_data
+# wr_addr= 6
+# wr_data=191
+#  SUCCESS ! RD_data =  62 :  62 = temp_data
+# wr_addr= 5
+# wr_data= 96
+#  SUCCESS ! RD_data =  71 :  71 = temp_data
+# wr_addr= 7
+# wr_data= 82
+#  SUCCESS ! RD_data = 191 : 191 = temp_data
+# wr_addr= 8
+# wr_data= 11
+#  SUCCESS ! RD_data =  96 :  96 = temp_data
+# wr_addr= 2
+# wr_data= 96
+#  SUCCESS ! RD_data =  82 :  82 = temp_data
+# wr_addr= 4
+# wr_data=146
+#  SUCCESS ! RD_data =  11 :  11 = temp_data
+# wr_addr= 9
+# wr_data=200
+#  SUCCESS ! RD_data =  96 :  96 = temp_data
+# wr_addr= 3
+# wr_data= 79
+#  SUCCESS ! RD_data = 146 : 146 = temp_data
+# wr_addr= 5
+# wr_data=183
+#  SUCCESS ! RD_data = 200 : 200 = temp_data
+# wr_addr=14
+# wr_data= 84
+#  SUCCESS ! RD_data =  79 :  79 = temp_data
+# wr_addr= 0
+# wr_data=168
+#  SUCCESS ! RD_data = 183 : 183 = temp_data
+# wr_addr=15
+# wr_data= 87
+#  SUCCESS ! RD_data =  84 :  84 = temp_data
+# wr_addr= 1
+# wr_data= 43
+#  SUCCESS ! RD_data = 168 : 168 = temp_data
+# wr_addr=10
+# wr_data=116
+#  SUCCESS ! RD_data =  87 :  87 = temp_data
+# wr_addr=12
+# wr_data=104
+#  SUCCESS ! RD_data =  43 :  43 = temp_data
+# wr_addr= 6
+# wr_data=217
+#  SUCCESS ! RD_data = 116 : 116 = temp_data
+#  SUCCESS ! RD_data = 104 : 104 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+#  SUCCESS ! RD_data = 217 : 217 = temp_data
+# ** Note: $finish    : ../TOP/fifo_top.sv(36)
+#    Time: 500 ns  Iteration: 0  Instance: /fifo_top
