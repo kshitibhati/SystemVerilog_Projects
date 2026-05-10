@@ -1,0 +1,30 @@
+# Questa/ModelSim
+work/
+transcript
+*.wlf
+*.log
+*.jou
+*.pb
+*.vstf
+*.ucdb
+
+# Compiled files
+*.o
+*.obj
+
+# Temp
+*.tmp
+
+# Archives
+*.rar
+*.zip
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Simulation generated
+SIM/
